@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <script>document.documentElement.className+=" js";window.addEventListener("error",function(e){if(e&&e.error)document.documentElement.className=document.documentElement.className.replace(" js","")});</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proyecta Construcciones | Construcción y remodelación en Temuco</title>
-<meta name="description" content="Construimos, habilitamos y transformamos locales comerciales, oficinas, galpones, fachadas y viviendas en Temuco y La Araucanía. Presupuesto por partidas, contrato, plazo definido y equipo propio.">
+<title>Constructora en Temuco | Proyecta Construcciones</title>
+<meta name="description" content="Empresa constructora en Temuco y La Araucanía. Más de 40 obras desde 2021: locales, oficinas y galpones, con equipo propio. Cotiza por WhatsApp.">
 <meta name="theme-color" content="#111111">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/icono.png">
@@ -96,6 +96,7 @@ section{padding:96px 0}
 .portada .lead{font-size:clamp(1.02rem,1.25vw,1.16rem);color:#d9d4cb;max-width:540px}
 .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .nota-cta{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:.9rem;color:#cfc9bf}
+.nota-cta.nota-aut{margin-top:8px}
 .nota-cta svg{width:17px;height:17px;flex:none;fill:none;stroke:var(--oro);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .cifras-portada{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:34px;padding-top:22px;border-top:1px solid #2a2a2a}
 .cifras-portada li{padding-right:16px}
@@ -127,6 +128,9 @@ section{padding:96px 0}
 .franja{margin-top:26px;background:var(--carbon);color:#fff;border-radius:var(--radio);padding:26px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .franja p{font-size:1.08rem;font-weight:600;max-width:760px}
 .franja p em{font-style:normal;color:var(--oro)}
+.franja-terreno{margin-top:14px;background:var(--blanco);color:var(--texto);border:1.5px solid var(--oro)}
+.franja-terreno h3{font-size:1.22rem;font-weight:800;margin-bottom:6px}
+.franja-terreno p{font-size:1rem;font-weight:500;color:var(--gris);max-width:680px}
 
 /* render → obra */
 .pestanas{display:flex;flex-wrap:wrap;gap:10px;margin:40px 0 26px}
@@ -333,7 +337,7 @@ html.js .revelar.visible{opacity:1;transform:none}
       <a href="#obras">Obras</a>
       <a href="#proceso">Cómo trabajamos</a>
       <a href="#instagram">Instagram</a>
-      <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%2C%20vi%20su%20p%C3%A1gina%20web.%20Quiero%20cotizar%3A%20" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%20Construcciones%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar.%0ATipo%20de%20obra%3A%20%0AComuna%3A%20%0APara%20cu%C3%A1ndo%3A%20" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
     </nav>
     <button class="hamburguesa" id="hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
   </div>
@@ -347,10 +351,11 @@ html.js .revelar.visible{opacity:1;transform:none}
       <h1>Tu local, oficina o galpón, <em>listo para operar.</em></h1>
       <p class="lead">Arquitectura, presupuesto por partidas y obra con equipo propio. Trabajamos por etapas, sin cerrar tu negocio.</p>
       <div class="acciones">
-        <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%2C%20vi%20su%20p%C3%A1gina%20web.%20Quiero%20cotizar%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1a15 15 0 0 1-1.6-.6 12.3 12.3 0 0 1-4.7-4.2 5.4 5.4 0 0 1-1.1-2.9 3.1 3.1 0 0 1 1-2.3 1 1 0 0 1 .7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6a9 9 0 0 0 1.6 2 8 8 0 0 0 2.4 1.5c.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Cotizar por WhatsApp</a>
+        <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%20Construcciones%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar.%0ATipo%20de%20obra%3A%20%0AComuna%3A%20%0APara%20cu%C3%A1ndo%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1a15 15 0 0 1-1.6-.6 12.3 12.3 0 0 1-4.7-4.2 5.4 5.4 0 0 1-1.1-2.9 3.1 3.1 0 0 1 1-2.3 1 1 0 0 1 .7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6a9 9 0 0 0 1.6 2 8 8 0 0 0 2.4 1.5c.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Cotizar por WhatsApp</a>
         <a class="btn btn-linea" href="#obras">Ver obras</a>
       </div>
       <p class="nota-cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Envíanos planos, un croquis o solo la idea.</p>
+      <p class="nota-cta nota-aut"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6.5v5.2c0 4.6 3.4 8.1 8 9.3 4.6-1.2 8-4.7 8-9.3V6.5L12 3Z"/><path d="m8.6 12.2 2.4 2.4 4.6-4.8"/></svg>Cálculo y dirección técnica a cargo de un ingeniero civil estructural.</p>
       <ul class="cifras-portada" aria-label="Proyecta en cifras">
         <li><b>+40</b><span>obras y trabajos desde 2021</span></li>
         <li><b>+15</b><span>mandantes: empresas, instituciones y particulares</span></li>
@@ -413,7 +418,14 @@ html.js .revelar.visible{opacity:1;transform:none}
     </div>
     <div class="franja revelar">
       <p>Arquitectura, renders 3D y cálculo estructural <em>en la misma propuesta</em>: ves tu proyecto antes de construirlo.</p>
-      <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%2C%20vi%20su%20p%C3%A1gina%20web.%20Quiero%20cotizar%3A%20" target="_blank" rel="noopener">Quiero cotizar</a>
+      <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%20Construcciones%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar.%0ATipo%20de%20obra%3A%20%0AComuna%3A%20%0APara%20cu%C3%A1ndo%3A%20" target="_blank" rel="noopener">Quiero cotizar</a>
+    </div>
+    <div class="franja franja-terreno revelar">
+      <div>
+        <h3>¿Tienes un terreno y quieres rentabilizarlo?</h3>
+        <p>Revisamos qué se puede construir y lo construimos para que rente: locales, galpones y bodegas.</p>
+      </div>
+      <a class="btn btn-oscuro btn-terreno" href="https://wa.me/56989229637?text=Hola%20Proyecta%20Construcciones%2C%20tengo%20un%20terreno%20y%20quiero%20ver%20qu%C3%A9%20se%20puede%20construir%20para%20que%20rente.%0AComuna%3A%20%0ATama%C3%B1o%20aproximado%3A%20" target="_blank" rel="noopener">Consultar por mi terreno</a>
     </div>
   </div>
 </section>
@@ -481,11 +493,11 @@ html.js .revelar.visible{opacity:1;transform:none}
 <section class="contacto" id="contacto">
   <div class="contenedor">
     <div class="revelar">
-      <span class="kicker">Contacto</span>
-      <h2>Tu proyecto puede ser <em>el siguiente.</em></h2>
-      <p class="bajada">Escríbenos por WhatsApp con lo que tengas y coordinamos una visita para cotizar. Atendemos Temuco y La Araucanía.</p>
+      <span class="kicker">¿Qué hacemos?</span>
+      <h2>Hacer realidad <em>tus proyectos.</em></h2>
+      <p class="bajada">Escríbenos por WhatsApp con lo que tengas. Si es en Temuco o los alrededores, la visita para cotizar no tiene costo.</p>
       <div class="canales">
-        <a class="canal wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%2C%20vi%20su%20p%C3%A1gina%20web.%20Quiero%20cotizar%3A%20" target="_blank" rel="noopener">
+        <a class="canal wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%20Construcciones%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar.%0ATipo%20de%20obra%3A%20%0AComuna%3A%20%0APara%20cu%C3%A1ndo%3A%20" target="_blank" rel="noopener">
           <span class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12Z"/></svg></span>
           <span><small>WhatsApp</small><b>+56 9 8922 9637</b></span>
         </a>
@@ -507,7 +519,7 @@ html.js .revelar.visible{opacity:1;transform:none}
       <img src="img/ercilla_nave.jpg" alt="Nave recuperada en el sector Pueblo Nuevo, Temuco" loading="lazy">
       <div>
         <p>Envíanos planos, un croquis o solo la idea.</p>
-        <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%2C%20vi%20su%20p%C3%A1gina%20web.%20Quiero%20cotizar%3A%20" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%20Construcciones%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar.%0ATipo%20de%20obra%3A%20%0AComuna%3A%20%0APara%20cu%C3%A1ndo%3A%20" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
       </div>
     </div>
   </div>
@@ -522,7 +534,7 @@ html.js .revelar.visible{opacity:1;transform:none}
   </div>
 </footer>
 
-<a class="wa-flotante wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%2C%20vi%20su%20p%C3%A1gina%20web.%20Quiero%20cotizar%3A%20" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<a class="wa-flotante wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%20Construcciones%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar.%0ATipo%20de%20obra%3A%20%0AComuna%3A%20%0APara%20cu%C3%A1ndo%3A%20" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
   <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1a15 15 0 0 1-1.6-.6 12.3 12.3 0 0 1-4.7-4.2 5.4 5.4 0 0 1-1.1-2.9 3.1 3.1 0 0 1 1-2.3 1 1 0 0 1 .7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6a9 9 0 0 0 1.6 2 8 8 0 0 0 2.4 1.5c.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
 </a>
 
@@ -538,7 +550,7 @@ html.js .revelar.visible{opacity:1;transform:none}
     <div class="lugar" id="v-lugar"></div>
     <p id="v-texto"></p>
     <div class="miniaturas" id="v-mini"></div>
-    <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%2C%20vi%20su%20p%C3%A1gina%20web.%20Quiero%20cotizar%3A%20" target="_blank" rel="noopener">Quiero algo así</a>
+    <a class="btn btn-oro wa" href="https://wa.me/56989229637?text=Hola%20Proyecta%20Construcciones%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar.%0ATipo%20de%20obra%3A%20%0AComuna%3A%20%0APara%20cu%C3%A1ndo%3A%20" target="_blank" rel="noopener">Quiero algo así</a>
   </aside>
   <button class="cerrar" id="v-cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
 </div>
@@ -546,7 +558,7 @@ html.js .revelar.visible{opacity:1;transform:none}
 <script src="instagram.js"></script>
 <script>
 /* ---------- datos ---------- */
-const WA = "https://wa.me/56989229637?text=" + encodeURIComponent("Hola Proyecta, vi su página web. Quiero cotizar: ");
+const WA = "https://wa.me/56989229637?text=" + encodeURIComponent("Hola Proyecta Construcciones, vi su página web y quiero cotizar.\nTipo de obra: \nComuna: \nPara cuándo: ");
 
 const CATEGORIAS = {comercio:"Comercio", oficinas:"Oficinas", industria:"Industria", fachadas:"Fachadas", vivienda:"Vivienda y recreación"};
 
@@ -711,6 +723,7 @@ function pintarVisor(){
   document.getElementById("v-titulo").textContent = o.titulo;
   document.getElementById("v-lugar").textContent = o.lugar + " · " + f[1];
   document.getElementById("v-texto").textContent = o.texto;
+  document.querySelector("#visor a.wa").href = "https://wa.me/56989229637?text=" + encodeURIComponent("Hola Proyecta Construcciones, vi la obra «" + o.titulo + "» en su página web y quiero algo parecido.\nComuna: \nPara cuándo: ");
   vMini.innerHTML = "";
   if (o.fotos.length > 1) o.fotos.forEach((x, j) => {
     const b = document.createElement("button");
