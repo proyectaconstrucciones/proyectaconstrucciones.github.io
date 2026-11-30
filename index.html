@@ -2,6 +2,7 @@
 <html lang="es-CL">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.className+=" js";window.addEventListener("error",function(e){if(e&&e.error)document.documentElement.className=document.documentElement.className.replace(" js","")});</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proyecta Construcciones | Construcción y remodelación en Temuco</title>
 <meta name="description" content="Construimos, habilitamos y transformamos locales comerciales, oficinas, galpones, fachadas y viviendas en Temuco y La Araucanía. Presupuesto por partidas, contrato, plazo definido y equipo propio.">
@@ -241,8 +242,8 @@ footer a:hover{color:var(--oro)}
 .visor .lado .btn{margin-top:26px}
 
 /* aparición al hacer scroll */
-.revelar{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
-.revelar.visible{opacity:1;transform:none}
+html.js .revelar{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+html.js .revelar.visible{opacity:1;transform:none}
 
 @media (max-width:1024px){
   .servicios-grid{grid-template-columns:repeat(2,1fr)}
@@ -253,8 +254,13 @@ footer a:hover{color:var(--oro)}
   .contacto .contenedor{grid-template-columns:1fr}
   .visor{grid-template-columns:1fr;grid-template-rows:1fr auto}
   .visor .lado{padding:24px;max-height:40vh}
+  .visor .lado .btn{position:sticky;bottom:-24px;display:flex;justify-content:center;margin:20px -24px -24px;border-radius:0;padding:16px 24px;box-shadow:0 -10px 18px rgba(0,0,0,.5)}
+  .visor .lado .btn:hover{transform:none}
 }
 @media (max-width:860px){
+  html:not(.js) .hamburguesa{display:none!important}
+  html:not(.js) .menu{position:static!important;transform:none!important;visibility:visible!important;width:auto!important;height:auto!important;background:none!important;padding:0!important;box-shadow:none!important;flex-direction:row!important}
+  html:not(.js) .menu a:not(.btn){display:none}
   .hamburguesa{display:flex}
   .cabecera.solida{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(17,17,17,.98)}
   .menu{position:fixed;top:0;right:0;bottom:0;height:100vh;height:100dvh;width:min(82vw,340px);background:#121212;flex-direction:column;align-items:flex-start;padding:96px 30px 30px;gap:24px;transform:translateX(100%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s;box-shadow:-20px 0 40px rgba(0,0,0,.4)}
@@ -312,7 +318,7 @@ footer a:hover{color:var(--oro)}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
-  .revelar{opacity:1;transform:none}
+  html.js .revelar{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -745,8 +751,10 @@ const ig = document.getElementById("ig-grid");
 if (!ig.children.length) document.getElementById("instagram").style.display = "none";
 
 /* ---------- aparición ---------- */
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("visible"); io.unobserve(e.target); } }), {threshold:.12});
-document.querySelectorAll(".revelar").forEach(el => io.observe(el));
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("visible"); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll(".revelar").forEach(el => io.observe(el));
+} else document.querySelectorAll(".revelar").forEach(el => el.classList.add("visible"));
 </script>
 <!-- Cloudflare Web Analytics: visitas sin cookies ni datos personales -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3837045f6bb64d1abbf760f7f981b062"}'></script>
