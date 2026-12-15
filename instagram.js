@@ -2,6 +2,12 @@
    NO editar a mano: se genera con agregar_instagram.py desde instagram.json. */
 window.IG_POSTS = [
   {
+    "img": "img/ig/2026-12-14_1.jpg",
+    "url": "https://www.instagram.com/p/Dg8sxTQmw5R/",
+    "fecha": "2026-12-14",
+    "texto": "¿Tienes una idea de emprendimiento y no sabes por dónde partir?"
+  },
+  {
     "img": "img/ig/2026-12-10_1.jpg",
     "url": "https://www.instagram.com/p/DgyZTTSFTg4/",
     "fecha": "2026-12-10",
